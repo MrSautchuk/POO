@@ -1,0 +1,5 @@
+Software que cadastra pacientes de uma academia de emagrecimento
+    - Cadastrar Usuário
+    - Calcular IMC
+    - Gerar diagnóstico
+    - Listar relatório de usuários
