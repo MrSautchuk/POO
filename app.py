@@ -1,8 +1,8 @@
 from paciente import Paciente
 
-p = Paciente("Vando", 30, 1.83, 100);
-
-print(p.nome)
-print(p.idade)
-print(p.altura)
-print(p.peso)
+v = Paciente("Vando", 30, 1.83, 100)
+a = Paciente("Allan", 30, 1.72, 81)
+r = Paciente("Rafael", 19, 1.70, 56)
+print(v)
+print(a)
+print(r)
